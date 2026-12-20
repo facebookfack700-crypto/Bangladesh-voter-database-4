@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:det"]={"detoyan":[885846],"detri":[2355328]};

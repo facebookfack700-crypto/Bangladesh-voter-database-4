@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alj"]={"aljamiul":[271813],"aljadid":[627729],"aljahid":[1411299,451002],"aljubar":[1732348],"aljubal":[1756918],"aljorip":[1873070],"aljami":[2184173],"aljakerin":[2291535],"aljabir":[2326982],"aljubayer":[2368716],"aljihad":[2376269],"aljamal":[2442822],"aljobayer":[2629524],"aljisan":[2909657]};

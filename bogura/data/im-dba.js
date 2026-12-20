@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dba"]={"dbadosi":[679836],"dbasi":[2012008],"dbam":[2697055]};

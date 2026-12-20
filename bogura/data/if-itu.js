@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itu"]={"itula":[47534,948763],"itu":[80321,2707067],"itulja":[1378232],"itubula":[1995461],"itulah":[2157231,630166]};

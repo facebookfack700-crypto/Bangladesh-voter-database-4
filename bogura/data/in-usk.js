@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usk"]={"uskinur":[2208900]};

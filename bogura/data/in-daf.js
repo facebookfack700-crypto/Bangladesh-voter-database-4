@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:daf"]={"dafadar":[728962,465339,1472,1744,78,43658]};

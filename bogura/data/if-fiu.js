@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fiu"]={"fiul":[2202172,331974]};

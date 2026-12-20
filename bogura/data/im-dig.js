@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dig"]={"digambori":[1944740]};

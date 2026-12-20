@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:emt"]={"emtofikul":[1298286],"emti":[1389394,349681],"emtohidul":[2248020]};

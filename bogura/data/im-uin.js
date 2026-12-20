@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uin"]={"uinaja":[410001],"uina":[1189672],"uin":[2665711,89]};

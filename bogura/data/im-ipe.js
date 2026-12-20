@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ipe"]={"ipena":[161057,55]};

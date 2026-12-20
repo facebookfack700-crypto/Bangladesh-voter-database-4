@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:paf"]={"pafin":[936322,1069325]};

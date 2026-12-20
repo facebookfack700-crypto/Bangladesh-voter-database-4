@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uts"]={"utsa":[2266507,2,86]};

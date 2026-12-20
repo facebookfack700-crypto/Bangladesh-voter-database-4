@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eta"]={"etajul":[398268,359232,3731,144,52872],"etaj":[1353398],"etab":[1363929],"etahar":[2042732]};

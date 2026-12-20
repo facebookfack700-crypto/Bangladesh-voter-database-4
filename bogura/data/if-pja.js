@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pja"]={"pjang":[41402],"pjaker":[248358],"pjamanik":[263968,2279450,168569],"pjada":[330856,1159997,129196,808587,382379,1705],"pjarimohon":[478423,1448394],"pjarilal":[788520,72],"pjasu":[889721],"pjaris":[1944100],"pjares":[1970988],"pjakar":[2398888]};

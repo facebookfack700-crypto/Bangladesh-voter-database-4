@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:goi"]={"goimodin":[1262360],"goim":[1372956,814651]};

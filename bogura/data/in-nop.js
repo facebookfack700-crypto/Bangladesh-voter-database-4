@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nop"]={"nopur":[190583,233750],"nopi":[987861],"nopisa":[1462193],"nopen":[1512457],"nopal":[1684645],"nopija":[1973504],"nopiyara":[2548709]};

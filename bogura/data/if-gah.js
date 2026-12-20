@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gah"]={"gahu":[451593,5180],"gaheb":[871185],"gaher":[871212,26,1346926],"gahadula":[1204455]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uda"]={"udar":[188977,2220161],"udasi":[683208,1037572],"udabanu":[946273],"udan":[970938,103868],"udatun":[1592930],"udadin":[1714479],"uday":[1771525],"udahoron":[1855330],"udas":[1922828],"udayer":[2737106],"uda":[2959791]};

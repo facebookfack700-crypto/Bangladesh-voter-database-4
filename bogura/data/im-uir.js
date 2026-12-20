@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uir"]={"uiran":[2424230]};

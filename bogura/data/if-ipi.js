@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipi"]={"ipiyas":[160686,69,212256,634],"ipi":[2755359],"ipiyaj":[2854772]};

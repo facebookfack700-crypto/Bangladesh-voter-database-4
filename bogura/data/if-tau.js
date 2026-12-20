@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tau"]={"taus":[347809,610593],"taujul":[491005,1268017],"taujula":[2231631]};

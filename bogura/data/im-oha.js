@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oha"]={"ohala":[130860],"ohadon":[229129],"ohayeda":[463585,820872],"ohab":[1198777,734211,1238,278084],"ohabunesa":[2416364],"ohabun":[2418091,502]};

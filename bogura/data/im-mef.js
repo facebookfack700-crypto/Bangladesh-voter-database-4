@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mef"]={"mefali":[11079,329275,417560],"mefela":[546230],"mefotahus":[615159],"mefotahul":[835058,181,363,1202432,81332,53671,6369,74465,73,182749,378768],"mefotahun":[995519],"mefaton":[1593704],"mefiya":[2470445]};

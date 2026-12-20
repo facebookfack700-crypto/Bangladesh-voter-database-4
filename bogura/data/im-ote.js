@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ote"]={"otemon":[1330962,309,2,2,2],"oteja":[2359326],"otena":[2503543],"ote":[2629230],"oten":[2864465]};

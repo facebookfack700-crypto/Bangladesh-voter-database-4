@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:joi"]={"joi":[1220827,1299285],"joimudin":[1238429],"joim":[2621701]};

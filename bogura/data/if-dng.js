@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngser":[1127893,50589,20832,1557348,16,22,87177,965]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:2y"]={"2y":[2400270,2]};

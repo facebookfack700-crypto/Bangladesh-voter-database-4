@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:liy"]={"liyasri":[68916],"liyara":[71007],"liyenos":[370359,149],"liyorobi":[540169,182593,8360,9790,65,11703,234733,367131,51686],"liyor":[737276,2245],"liyorojan":[888298],"liyakon":[1044511],"liyori":[1127297],"liyakot":[1843399,389881],"liyaton":[2753954],"liyatomon":[2765620],"liyaku":[2774159],"liya":[2858646,118]};

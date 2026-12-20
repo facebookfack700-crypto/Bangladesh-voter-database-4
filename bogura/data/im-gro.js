@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gro"]={"grohon":[271470,47232,21987,334167,4,28,93234,326269,1279,11],"groma":[911925],"grohonobala":[1096343]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aof"]={"aofun":[1299964,1556867]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pau"]={"paulus":[472262],"paumusa":[1170266,623795,59001],"paumosa":[1346739,488699],"pau":[1637026,88],"pauya":[1923350],"paukar":[2388367]};

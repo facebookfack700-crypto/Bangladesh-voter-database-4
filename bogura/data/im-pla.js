@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pla"]={"plasomin":[653515],"plaboni":[1405018]};

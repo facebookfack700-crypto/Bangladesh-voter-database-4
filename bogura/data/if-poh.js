@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poh"]={"pohelal":[247316],"pohes":[772033],"pohatu":[875657,1261054],"pohir":[982660,2,115,26587,67,52692,2,4],"poholad":[1048926,1624927]};

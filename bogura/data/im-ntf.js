@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ntf"]={"ntful":[130500],"ntfon":[783736]};

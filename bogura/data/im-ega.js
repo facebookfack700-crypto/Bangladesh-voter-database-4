@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ega"]={"egaron":[1339359,379584]};

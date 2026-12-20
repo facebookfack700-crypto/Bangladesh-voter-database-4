@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ufo"]={"ufojan":[132495,348629,165],"ufon":[2597099]};

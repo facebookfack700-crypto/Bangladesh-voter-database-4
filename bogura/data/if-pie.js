@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pie"]={"piem":[366972,789406,87908,3959,928971,35177,12,145715,126184],"piemsamosul":[1084864],"piemakosudur":[1192578],"piemosarof":[1254306]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tei"]={"teiji":[200953],"teiman":[247508],"teikun":[889579],"teihida":[2074127]};

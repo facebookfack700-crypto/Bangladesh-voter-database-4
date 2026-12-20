@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:akn"]={"akn":[1549594,835485],"aknd":[2427438]};

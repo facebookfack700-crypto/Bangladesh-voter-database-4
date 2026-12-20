@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:neu"]={"neuya":[2227399],"neura":[2555373,2]};

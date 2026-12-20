@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uah"]={"uah":[1184368,226677,190974]};

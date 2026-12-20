@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mip"]={"mipul":[1777996],"mipotaf":[2426446]};

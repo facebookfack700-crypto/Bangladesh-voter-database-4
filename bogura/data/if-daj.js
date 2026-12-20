@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:daj"]={"dajem":[61783,617197,3742,35,8,524,244],"dajaman":[516124],"dajes":[521159],"dajer":[737986],"daji":[2204797],"dajolul":[2258005]};

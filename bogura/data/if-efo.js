@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efo"]={"efote":[378786,2070317],"efotadul":[486757],"efoten":[709571],"efotegar":[713495],"efotekar":[736588,274499],"eforan":[763118,765233],"eforaj":[1033059,1006123],"efoser":[1144913],"efotafur":[1353467],"eforam":[1374133],"eforo":[2174882],"efoj":[2268945],"efotekarujaman":[2447808],"efojul":[2799912]};

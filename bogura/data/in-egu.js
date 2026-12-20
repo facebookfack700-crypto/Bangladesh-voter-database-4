@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:egu"]={"eguna":[1837210,836897]};

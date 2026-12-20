@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dej"]={"dejar":[176107,1619196,792156],"dejoyar":[1471424],"dejen":[2467326],"dejendr":[2702331]};

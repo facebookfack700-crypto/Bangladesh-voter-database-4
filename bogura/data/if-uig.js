@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uig"]={"uigos":[2382456]};

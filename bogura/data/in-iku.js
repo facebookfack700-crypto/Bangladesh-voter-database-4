@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iku"]={"ikul":[689112,1948186],"iku":[877157,1664564]};

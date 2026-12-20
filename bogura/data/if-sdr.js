@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sdr"]={"sdr":[753237,1742718]};

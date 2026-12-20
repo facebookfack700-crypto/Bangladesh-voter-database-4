@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ken"]={"kenari":[130538,1293344,379687,65065],"kensi":[935547],"keno":[1214799],"kenota":[1259053],"kenoto":[1321447],"kent":[1329558],"kenar":[1691049],"kenedi":[2253642],"kenoyar":[2731125],"kendokar":[2918196],"kendar":[2930944]};

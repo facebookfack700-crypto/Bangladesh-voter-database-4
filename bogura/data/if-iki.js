@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iki"]={"ikim":[788779,76382,2113811],"iki":[1587388],"ikimodin":[2408447],"ikin":[2755517,127605],"ikindr":[2970149]};

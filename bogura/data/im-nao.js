@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nao"]={"naofuli":[66010,8326,5251,100658,7238,100096],"naoni":[332392],"naoyayotuyan":[1865027],"naoyatun":[2466284],"naoful":[2515561]};

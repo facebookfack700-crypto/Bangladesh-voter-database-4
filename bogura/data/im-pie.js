@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pie"]={"piejora":[1482173,306652]};

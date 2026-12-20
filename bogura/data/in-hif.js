@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hif"]={"hifojur":[471204,1777600],"hifojul":[610459,456522,1401549,456472],"hifojuma":[2797834]};

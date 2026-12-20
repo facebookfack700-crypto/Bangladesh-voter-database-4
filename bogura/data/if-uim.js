@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uim"]={"uimun":[595259],"uimodin":[806790,299454],"uimudin":[2122181],"uim":[2541057]};

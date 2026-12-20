@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jep"]={"jepat":[1496606,475658]};

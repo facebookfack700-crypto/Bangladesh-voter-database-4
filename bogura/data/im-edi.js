@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:edi"]={"ediya":[1984621],"edip":[2001413],"edi":[2880901]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jse"]={"jser":[1434109]};
